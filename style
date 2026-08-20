@@ -1,24 +1,17 @@
-   /* Configurações gerais da página */
+  
         body {
             font-family: Arial, sans-serif;
-            background-color:#5D737E; /*cor de fundo suave para o blog */
-            color:#ADD8E6 ;           /* Cor do texto principal */
+            background-color:#5D737E;
+            color:#ADD8E6 ;           
             margin: 0;
             padding: 0;
         }
 
-        /*
-           CABEÇALHO / ABERTURA DO BLOG
-           Usamos o contraste forte entre Roxo Escuro (#2c3e50) e Amarelo Dourado (#f1c40f)
-        */
         header {
-            background-color:#2F4F4F; /* Cor de fundo do topo */
-            color: #ffffff;           /* Cor do texto no topo */
+            background-color:#2F4F4F;
+            color: #ffffff;          
             padding: 40px 20px;
-            text-align: center;
-           
-            /* Borda/Margem de contraste destacada na parte inferior do topo */
-            border-bottom: 8px solid #f1c40f;
+            text-align: center;   
         }
 
         header h1 {
@@ -28,18 +21,15 @@
 
         header p {
             margin-top: 10px;
-            color: #f1c40f; /* Texto de apoio usando a cor de contraste */
+            color: #f1c40f;
             font-weight: bold;
         }
 
-        /* ÁREA DOS POSTS / CONTEÚDO */
         main {
             max-width: 800px;
             margin: 30px auto;
             padding: 0 20px;
         }
-
-        /* Cada artigo de curiosidade */
         article {
             background-color: #ffffff;
             border-radius: 8px;
@@ -52,18 +42,14 @@
             color: #2c3e50;
             margin-top: 0;
         }
-
-        /* ÁREA DOS BOTÕES DE CURTIR */
-        .interacao {
+        {
             margin-top: 20px;
             padding-top: 15px;
             border-top: 1px solid #eeeeee;
             display: flex;
             gap: 15px;
         }
-
-        /* Estilo comum dos dois botões */
-        button {
+       {
             padding: 10px 18px;
             border: none;
             border-radius: 5px;
